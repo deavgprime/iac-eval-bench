@@ -1,0 +1,51 @@
+{
+  "cover": {
+    "method": "Built-in image generation",
+    "selection": "Search blind spot",
+    "selected_by_author": "2026-11-28",
+    "prompt": "Create a sleek minimalist editorial cover illustration for a technical article about an AI agent that mistakes an uploaded document for a searchable document. Landscape 1536x1024, clean pale mint almost white background, restrained navy, electric cobalt and one small coral accent. Main visual: a large elegant magnifying glass in the foreground reveals an EMPTY dashed outline of a document; just behind a translucent vertical frosted-glass pane sits the REAL signed white contract with a simple navy handwritten signature squiggle and one small green checkmark. The contract is visibly present but not yet visible through search. Strong single visual metaphor, generous negative space, crisp vector-like geometry, subtle controlled depth, high-end editorial illustration, not a UI screenshot. Keep entire important composition in central wide horizontal band so it crops to a 1000x420 cover. No words, no letters, no numbers, no robots, no humans, no grain, no retro paper, no busy arrows, no gradients except very subtle glass shading. Use balanced large silhouettes and elegant proportions."
+  },
+  "inline_figures": {
+    "readiness-boundaries": "Editable SVG schematic",
+    "observed-timeline": "Matplotlib chart derived from retained local HTTP experiment",
+    "figure_data": [
+      [
+        "Upload acknowledged",
+        26.893448,
+        "#1855df",
+        "202 \u00b7 accepted"
+      ],
+      [
+        "Search returned",
+        29.671893,
+        "#1855df",
+        "200 \u00b7 empty list"
+      ],
+      [
+        "Caller answered",
+        33.576456,
+        "#cf5949",
+        "not_signed"
+      ],
+      [
+        "Worker marker set",
+        46.370041,
+        "#1855df",
+        "processing step complete"
+      ],
+      [
+        "Version visible",
+        273.647119,
+        "#208969",
+        "search can retrieve it"
+      ]
+    ]
+  },
+  "sha256": {
+    "readiness-boundaries.png": "80c3586d0546355e831946f0686b72c409d56c7f8f3c8f3fb79b1beddf837f5b",
+    "observed-timeline.svg": "6f15bf2c0739db8583b116ff4c1d9bce2aadcfa714eb94707eb8210f3acb8508",
+    "cover.png": "ae2d84f50c5b6e574681df02d1430dba8dff38e8a35768ffcd1b72109ac29c39",
+    "readiness-boundaries.svg": "0378c2926c53fcd2f25dba5d1b932fee65d26f0c9b5b7178c66e6ee681126c2e",
+    "observed-timeline.png": "4783cfe76a3625b15a670e8249d8af9b2baca1bfdefcc8c5d48623a11a2240b1"
+  }
+}
