@@ -1,5 +1,7 @@
 # IaC Eval Bench
 
+[Technical report and citation](https://deavgprime.github.io/research/iac-eval-bench/) · [Research evidence index](https://deavgprime.github.io/)
+
 [![CI](https://github.com/deavgprime/iac-eval-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/deavgprime/iac-eval-bench/actions/workflows/ci.yml)
 
 A small, reproducible benchmark for **LLM-generated Kubernetes configuration**. It combines offline schema validation, explicit task requirements, failure analysis and a resumable Python evaluation workflow.
